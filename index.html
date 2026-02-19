@@ -22,22 +22,42 @@
 
     <link rel="stylesheet" href="css/style-switcher.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
 
 
 </head>
 
-<div class="preloader">
-    <div class="box">
-        <div></div>
-        <div></div>
-        <div></div>
-
+<body>
+    <div class="preloader">
+        <div class="box">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
     </div>
 
-</div>
-
-
-<body class="dark">
+    <ul id="elements">
+        <li><i class="fas fa-code"></i></li>
+        <li><i class="fas fa-laptop-code"></i></li>
+        <li><i class="fab fa-python"></i></li>
+        <li><i class="fab fa-html5"></i></li>
+        <li><i class="fab fa-css3-alt"></i></li>
+        <li><i class="fab fa-js"></i></li>
+        <li><i class="fas fa-database"></i></li>
+        <li><i class="fab fa-java"></i></li>
+        <li><i class="fab fa-react"></i></li>
+        <li><i class="fab fa-git-alt"></i></li>
+        <li><i class="fab fa-github"></i></li>
+        <li><i class="fab fa-docker"></i></li>
+        <li><i class="fab fa-aws"></i></li>
+        <li><i class="fas fa-cloud"></i></li>
+        <li><i class="fas fa-terminal"></i></li>
+        <li><i class="fab fa-node-js"></i></li>
+        <li><i class="fab fa-react"></i></li>
+        <li><i class="fas fa-server"></i></li>
+        <li><i class="fas fa-database"></i></li>
+        <li><i class="fas fa-brain"></i></li>
+    </ul>
 
 
     <header class="header">
@@ -96,7 +116,7 @@
             </div>
             <div class="home-img">
                 <div class="img-box inner-shadow">
-                    <img src="img\portfolio\1694030676563.jpeg.jpg" class="outer-shadow" alt="">
+                    <img src="img/portfolio/1694030676563.jpeg.jpg" class="outer-shadow" alt="">
                 </div>
             </div>
         </div>
@@ -119,26 +139,26 @@
         <div class="row">
             <div class="about-img">
                 <div class="img-box inner-shadow">
-                    <img src="img\portfolio\1694030676563.jpeg.jpg" class="outer-shadow hover-in-shadow" alt="">
+                    <img src="img/portfolio/1694030676563.jpeg.jpg" class="outer-shadow hover-in-shadow" alt="">
                 </div>
 
                 <div class="social-links">
-                    <a href="https://www.instagram.com/notebook._23/" target="_blank" class="outer-shadow hover-in-shadow"><i
+                    <a href="https://www.instagram.com/anamikaa.verma._/" target="_blank" class="outer-shadow hover-in-shadow"><i
             class="fab fa-instagram"></i></a>
                    
                     <a href="mailto:anamikatverma888@gmail.com" target="_blank" class="outer-shadow hover-in-shadow"><i
             class="fab fa-google"></i></a>
                     <a href="https://github.com/anamika-verma" target="_blank" class="outer-shadow hover-in-shadow"><i
             class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/anamika-verma" target="_blank" class="outer-shadow hover-in-shadow"><i
+                    <a href="https://www.linkedin.com/in/anamika-verma-11343a3a1" target="_blank" class="outer-shadow hover-in-shadow"><i
             class="fab fa-linkedin"></i></a>
                 </div>
             </div>
 
             <div class="about-info">
-                <p><span>Hi! My name is <span style="color: var(--skin-color);">Anamika Verma</span>. </span>I am a tech enthusiast currently pursuing a Bachelor of Technology in <span style="color: var(--skin-color);">Computer Science and Engineering - Artificial Intelligence</span> at Gautam Buddha University, Greater Noida.</p>
+                <p><span>Hi! My name is <span style="color: var(--skin-color);">Anamika Verma</span>. </span>I am a <span style="color: var(--skin-color);">MERN Stack Developer</span> and tech enthusiast currently pursuing a Bachelor of Technology in <span style="color: var(--skin-color);">Computer Science and Engineering - Artificial Intelligence</span> at Gautam Buddha University, Greater Noida.</p>
                 <p>My journey includes impactful roles such as <span style="color: var(--skin-color);">Event Management Coordinator</span> for GLICH and <span style="color: var(--skin-color);">Research Coordinator</span> for the Techno Cultural Club. These experiences have equipped me with organizational and analytical skills critical for success in tech-driven projects.</p>
-                <p>With a strong foundation in Python, MySQL, R, and cloud technologies, I have contributed to projects like <span style="color: var(--skin-color);">Farmer's Buddy</span>, an innovative app to streamline the agricultural supply chain. My passion for problem-solving drives me to create technology solutions that make a difference.</p>
+                <p>With a strong foundation in <span style="color: var(--skin-color);">Node.js, React, MongoDB</span>, and cloud technologies, I have contributed to projects like <span style="color: var(--skin-color);">Farmer's Buddy</span>. My passion for problem-solving drives me to create technology solutions that make a difference.</p>
                 <a href="https://github.com/anamika8076/my_website/blob/main/anamika_resume.pdf" target="_blank" class="btn-1 btn-0 outer-shadow hover-in-shadow" download>My Resume</a>
             </div>
         </div>
@@ -159,7 +179,10 @@
                     <div class="row">
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>Python</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-python"></i></div>
+                                <p>Python</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(85% - 14px)">
                                     <span>85%</span>
@@ -168,7 +191,10 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>MySQL</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fas fa-database"></i></div>
+                                <p>MySQL</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(80% - 14px)">
                                     <span>80%</span>
@@ -177,7 +203,10 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>R Language</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-r-project"></i></div>
+                                <p>R Language</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(70% - 14px)">
                                     <span>70%</span>
@@ -186,7 +215,10 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>CSS, HTML</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-html5"></i></div>
+                                <p>CSS, HTML</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(75% - 14px)">
                                     <span>75%</span>
@@ -195,7 +227,10 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>Google Cloud Platform</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-google"></i></div>
+                                <p>Google Cloud Platform</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(60% - 14px)">
                                     <span>60%</span>
@@ -204,7 +239,10 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>Figma</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-figma"></i></div>
+                                <p>Figma</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(90% - 14px)">
                                     <span>90%</span>
@@ -213,10 +251,73 @@
                         </div>
                         <!--Skill items-->
                         <div class="skill-item">
-                            <p>MATLAB</p>
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fas fa-code"></i></div>
+                                <p>MATLAB</p>
+                            </div>
                             <div class="progress inner-shadow">
                                 <div class="progress-bar" style="width: calc(65% - 14px)">
                                     <span>65%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Skill items-->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-node-js"></i></div>
+                                <p>Node.js & Express.js</p>
+                            </div>
+                            <div class="progress inner-shadow">
+                                <div class="progress-bar" style="width: calc(85% - 14px)">
+                                    <span>85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Skill items-->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fab fa-react"></i></div>
+                                <p>React.js</p>
+                            </div>
+                            <div class="progress inner-shadow">
+                                <div class="progress-bar" style="width: calc(90% - 14px)">
+                                    <span>90%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Skill items-->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fas fa-leaf"></i></div>
+                                <p>MongoDB</p>
+                            </div>
+                            <div class="progress inner-shadow">
+                                <div class="progress-bar" style="width: calc(80% - 14px)">
+                                    <span>80%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Skill items-->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fas fa-wind"></i></div>
+                                <p>Tailwind CSS</p>
+                            </div>
+                            <div class="progress inner-shadow">
+                                <div class="progress-bar" style="width: calc(95% - 14px)">
+                                    <span>95%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Skill items-->
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="icon-box outer-shadow"><i class="fas fa-brain"></i></div>
+                                <p>Generative AI</p>
+                            </div>
+                            <div class="progress inner-shadow">
+                                <div class="progress-bar" style="width: calc(75% - 14px)">
+                                    <span>75%</span>
                                 </div>
                             </div>
                         </div>
@@ -394,7 +495,7 @@
             
               <div class="card 2">
               <div class="card_image">
-                <img src="img\portfolio\WhatsApp Image 2025-01-19 at 01.52.49_0b0b88ff.jpg" />
+                <img src="img/portfolio/WhatsApp Image 2025-01-19 at 01.52.49_0b0b88ff.jpg" />
                 </div>
               <div class="card_title title-white">
                 <p>
@@ -402,40 +503,22 @@
               </div>
             </div>
             
-            <div class="card 3">
+              <div class="card 8">
                 <div class="card_image">
-                  <img src="https://cdn.dribbble.com/userupload/8170983/file/original-faadaa5f79ebf8a552f4039b6e236c28.png?compress=1&resize=1504x1072" />
-                  </div>
-                <div class="card_title title-white">
-                  <p>3D Spider-Man UI Design <a href="https://www.figma.com/file/NTEYsIAwmQQK3py9I8ZfxL/MARVELS-(Community)?type=design&node-id=0%3A1&mode=design&t=ZnCz5ctJubrVMIjb-1" target="_blank"><i class="fab fa-figma github-icon"></i></a></p>
-                </div>
-              </div>
-            
-            <div class="card 4">
-              <div class="card_image">
-                <img src="https://emitra-bugsquashers.netlify.app/Images/Colourful%20Scrapbook%20Collage%20Media%20Marketing%20Brainstorm%20Presentation.png" />
-              </div>
-              <div class="card_title title-white">
-                <p>E-MITRA <a  href="https://emitrafinal.netlify.app/" target="_blank">Live</a></p>
-              </div>
-            </div>
-              
-              <div class="card 5">
-              <div class="card_image">
-                <img src="img\portfolio\Recording_2023-03-25_212325_AdobeExpress(1).gif" />
-                </div>
-              <div class="card_title title-white">
-                <p>
-                    Gemini spotify <a href="https://www.figma.com/file/tOpoyLI4CjFk5IBlANwZx7/Gemini-spotify?type=design&node-id=0%3A1&mode=design&t=snIhCtIYzXi6dqBR-1" target="_blank"><i class="fab fa-figma github-icon"></i></a> </p>
-              </div>
-              </div>
-              <div class="card 6">
-                <div class="card_image">
-                  <img src="img\portfolio\Task .png" />
+                  <img src="img/portfolio/image.png" />
                   </div>
                 <div class="card_title title-white">
                   <p>
-                      Class Central Website Re-design <a href="https://www.figma.com/file/a11qixHNSMonDPZWpUHQNo/Task-2?type=design&node-id=0%3A1&mode=design&t=tDUYHjQuHVWsBp8J-1" target="_blank"><i class="fab fa-figma github-icon"></i></a> </p>
+                      Bookstore App <a href="#" target="_blank"><i class="fab fa-github github-icon"></i></a> </p>
+                </div>
+                </div>
+              <div class="card 10">
+                <div class="card_image">
+                  <img src="img/portfolio/image copy.png" />
+                  </div>
+                <div class="card_title title-white">
+                  <p>
+                      College Research Management <a href="#" target="_blank"><i class="fab fa-github github-icon"></i></a> </p>
                 </div>
                 </div>
                

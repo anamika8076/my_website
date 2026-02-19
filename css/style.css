@@ -1,12 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner&family=Roboto:ital@1&display=swap');
 :root {
-    --bg-black-900: #000000;
-    --bg-black-100: #dddddd;
-    --bg-black-50: #eff0f4;
+    --bg-black-900: #ffffff;
+    --bg-black-100: #ffe4e1;
+    --bg-black-50: #fff0f5;
     --text-black-900: #000000;
     --text-black-700: #555555;
     --text-black-600: #666666;
     --text-black-300: #bbbbbb;
+    --skin-color: #ff1493;
     --outer-shadow: 3px 3px 3px#d0d0d0, -3px -3px 3px#f8f8f8;
     --outer-shadow-0: 000#dedede, #f8f8f8;
     --inner-shadow: inset 3px 3px 3px#d0d0d0, inset -3px -3px 3px #f8f8f8;
@@ -45,10 +46,10 @@ body {
 
 ul#elements li {
     list-style: none;
-    position: absolute;
+    position: fixed;
     transition: .5s;
     max-width: 100%;
-    z-index: -99999999999;
+    z-index: 0;
 }
 
 ul#elements li:nth-child(n+1) {
@@ -1019,6 +1020,11 @@ img {
     display: none;
 }
 
+.section {
+    position: relative;
+    z-index: 1;
+}
+
 .section-title {
     padding: 0 15px;
     flex: 0 0 100%;
@@ -1295,11 +1301,33 @@ img {
     margin-bottom: 40px;
 }
 
+.skill-item .skill-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.skill-item .icon-box {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--skin-color);
+    font-size: 18px;
+}
+
 .skill-item p {
     font-size: 16px;
     color: var(--text-black-600);
     text-transform: capitalize;
     margin: 0 0 10px;
+}
+
+.skill-item .skill-header p {
+    margin: 0;
 }
 
 .skill-item .progress {

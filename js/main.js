@@ -113,7 +113,7 @@ function sendEmail() {
 
 
 var typed = new Typed(".typing", {
-    strings: ["Software Engineer", "Front-End Developer",  "UI/UX Designer","Community Builder", "Programmer"],
+    strings: ["MERN Stack Developer", "Generative AI Certified", "Software Engineer", "Front-End Developer", "UI/UX Designer", "Programmer"],
     typeSpeed: 100,
     backSpeed: 60,
     loop: true

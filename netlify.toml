@@ -1,0 +1,7 @@
+[build]
+  # Publish the project root (index.html is at the repo root)
+  publish = "."
+  # No build command for this plain static site
+  command = ""
+
+# You can add redirects or headers here if needed later.
