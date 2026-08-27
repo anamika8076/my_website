@@ -1,4 +1,5 @@
 (() => {
+    
     const hamburgerbtn = document.querySelector(".hamburger-btn"),
         navMenu = document.querySelector(".nav-menu"),
         closeNavbtn = navMenu.querySelector(".close-nav-menu");
