@@ -39,3 +39,18 @@ To use or contribute to this portfolio project, follow these steps:
 ## License
 
 This portfolio project is licensed under the [MIT License](LICENSE).
+
+**Deploying to Netlify**
+- **Overview**: This is a static site; Netlify can deploy it directly from this GitHub repository.
+- **Netlify UI**: In Netlify, choose "New site from Git" → connect your GitHub account → select the `anamika8076/my_website` repository → pick the `main` branch. Set the **Build command** to empty and **Publish directory** to `.` (project root). Then deploy.
+- **Netlify CLI (optional)**: Install the CLI and deploy from your machine:
+
+```
+npm install -g netlify-cli
+netlify login
+netlify init    # follow prompts to link or create a site
+netlify deploy --dir=. --prod
+```
+- **Config file**: A minimal `[build]` config is included in [netlify.toml](netlify.toml) to ensure Netlify publishes the project root.
+
+- **Continuous deploy**: Once the site is connected to Git, Netlify will automatically deploy on pushes to `main`.
