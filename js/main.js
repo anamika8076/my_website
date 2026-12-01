@@ -1,120 +1,136 @@
 (() => {
-    const hamburgerbtn = document.querySelector(".hamburger-btn"),
-        navMenu = document.querySelector(".nav-menu"),
-        closeNavbtn = navMenu.querySelector(".close-nav-menu");
+    const hamburgerBtn = document.getElementById("hamburger-btn");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    const closeDrawerBtn = document.getElementById("close-drawer");
+    const drawerBackdrop = document.getElementById("drawer-backdrop");
+    const mobileLinks = document.querySelectorAll(".mobile-link");
 
-    hamburgerbtn.addEventListener("click", showNavMenu);
-    closeNavbtn.addEventListener("click", hideNavmenu);
-
-    function showNavMenu() {
-        navMenu.classList.toggle("open");
-        bodyScrollingToggle();
+    function openDrawer() {
+        mobileDrawer.classList.add("open");
+        drawerBackdrop.classList.add("open");
+        mobileDrawer.setAttribute("aria-hidden", "false");
+        hamburgerBtn.setAttribute("aria-expanded", "true");
+        document.body.style.overflow = "hidden";
     }
 
-    function hideNavmenu() {
-        navMenu.classList.remove("open");
-        fadeOutEffect();
-        bodyScrollingToggle();
-
+    function closeDrawer() {
+        mobileDrawer.classList.remove("open");
+        drawerBackdrop.classList.remove("open");
+        mobileDrawer.setAttribute("aria-hidden", "true");
+        hamburgerBtn.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
     }
 
-    function fadeOutEffect() {
-        document.querySelector("fade-out-effect").classList.add("active");
-        setTimeout(() => {
-            document.querySelector("fade-out-effect").classList.remove("active");
-
-        }, 300)
-    }
-
-    document.addEventListener("click", (event) => {
-        if (event.target.classList.contains('link-item')) {
-            if (event.target.hash !== "") {
-                event.preventDefault();
-                const hash = event.target.hash;
-                document.querySelector(".section.active").classList.add("hide");
-                document.querySelector(".section.active").classList.remove("active");
-
-                document.querySelector(hash).classList.add("active");
-                document.querySelector(hash).classList.remove("hide");
-                navMenu.querySelector(".active").classList.add("outer-shadow", "hover-in-shadow");
-                navMenu.querySelector(".active").classList.remove("active");
-                event.target.classList.add("active");
-                event.target.classList.remove("outer-shadow", "hover-in-shadow");
-                hideNavmenu();
+    if (hamburgerBtn && mobileDrawer && closeDrawerBtn && drawerBackdrop) {
+        hamburgerBtn.addEventListener("click", openDrawer);
+        closeDrawerBtn.addEventListener("click", closeDrawer);
+        drawerBackdrop.addEventListener("click", closeDrawer);
+        mobileLinks.forEach((link) => link.addEventListener("click", closeDrawer));
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && mobileDrawer.classList.contains("open")) {
+                closeDrawer();
             }
-        }
-    })
-})();
-
-
-/*about section */
-
-(
-    ()=>{
-        const aboutSection=document.querySelector(".about-section"),tabsContainer = document.querySelector(".about-tabs");
-
-        tabsContainer.addEventListener("click" , (event) =>{
-
-            if(event.target.classList.contains("tab-item") && !event.target.classList.contains("active")){
-
-                
-                const target= event.target.getAttribute("data-target");
-                console.log(target);
-                
-                tabsContainer.querySelector(".active").classList.remove("outer-shadow", "active");
-
-                
-
-                event.target.classList.add("active","outer-shadow");
-
-                aboutSection.querySelector(".tab-content.active").classList.remove("active");
-
-                aboutSection.querySelector(target).classList.add("active");
-                
-            }
-        })
+        });
     }
-)();
 
+    // Active nav link highlight
+    const sections = document.querySelectorAll("main section[id]");
+    const navLinks = document.querySelectorAll(".nav-link");
 
+    if ("IntersectionObserver" in window) {
+        const navObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.id;
+                        navLinks.forEach((link) => {
+                            link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+                        });
+                        mobileLinks.forEach((link) => {
+                            link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+                        });
+                    }
+                });
+            },
+            { rootMargin: "-35% 0px -55% 0px" }
+        );
+        sections.forEach((section) => navObserver.observe(section));
+    }
 
+    // Project filters
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
 
-(() => {
-    const sections = document.querySelectorAll(".section");
-    sections.forEach((section) => {
-        if (!section.classList.contains("active")) {
-            section.classList.add("hide");
-        }
-    })
+    filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            const filter = btn.dataset.filter;
+            filterButtons.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            projectCards.forEach((card) => {
+                const categories = (card.dataset.category || "").split(/\s+/);
+                const visible = filter === "all" || categories.includes(filter);
+                card.classList.toggle("hidden-card", !visible);
+            });
+        });
+    });
+
+    // Toast notification
+    const toast = document.getElementById("toast");
+    let toastTimer;
+
+    function showToast(message) {
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 3500);
+    }
+
+    // Copy email
+    const copyEmailBtn = document.getElementById("copy-email-btn");
+    if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", async () => {
+            const email = copyEmailBtn.dataset.copy;
+            try {
+                await navigator.clipboard.writeText(email);
+                showToast(`Copied ${email}`);
+            } catch {
+                showToast(email);
+            }
+        });
+    }
+
+    // Contact form
+    const contactForm = document.getElementById("contact-form");
+    const formStatus = document.getElementById("form-status");
+    if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("contact-name").value.trim();
+            const email = document.getElementById("contact-email").value.trim();
+            const subject = document.getElementById("contact-subject").value.trim();
+            const message = document.getElementById("contact-message").value.trim();
+
+            if (!name || !email || !subject || !message) {
+                if (formStatus) formStatus.textContent = "Please fill in all fields.";
+                return;
+            }
+
+            const body = `Hi Anamika,\n\n${message}\n\nBest regards,\n${name} (${email})`;
+            const mailtoUrl = `mailto:anamikatverma888@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailtoUrl;
+
+            if (formStatus) {
+                formStatus.textContent = "Opening your email client...";
+            }
+            showToast("Opening email client to send your message.");
+            contactForm.reset();
+        });
+    }
+
+    const yearEl = document.getElementById("current-year");
+    if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+    }
 })();
-
-window.addEventListener("load", () => {
-    document.querySelector(".preloader").classList.add("fade-out");
-    setTimeout(() => {
-        document.querySelector(".preloader").style.display = "none";
-    }, 600)
-})
-
-function sendEmail() {
-    Email.send({
-        Host: "smtp.gmail.com",
-        Username: "tripti033bteceai21@igdtuw.ac.in",
-        Password: "",
-        To: 'tripti033bteceai21@igdtuw.ac.in',
-        From: document.getElementById("email").value,
-        Subject: "Enter the subject",
-        Body: "Name: +" + document.getElementById("name").value +
-            "<br> Email"
-    }).then(
-        message => alert(message)
-    );
-}
-
-
-
-var typed = new Typed(".typing", {
-    strings: ["Software Engineer", "Front-End Developer",  "UI/UX Designer","Community Builder", "Programmer"],
-    typeSpeed: 100,
-    backSpeed: 60,
-    loop: true
-});

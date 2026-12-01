@@ -1,566 +1,457 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <title>Anamika's Portfolio</title>
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <!-- font awesome -->
-    <link rel="stylesheet" type="text/css" href="css/font-awesome.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
-    <!-- main css -->
+    <title>Anamika Verma — Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Anamika Verma — B.Tech CSE (AI) student at Gautam Buddha University and Software Engineer Intern at TickYourList.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
     <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="./css/skins/color-1.css">
-    <link rel="stylesheet" type="text/css" href="./css/responsive.css">
-
-    <link rel="stylesheet" type="text/css" class="alternate-style" title="color-1" href="css/skins/color-1.css">
-    <link rel="stylesheet" type="text/css" class="alternate-style" title="color-2" href="css/skins/color-2.css" disabled>
-    <link rel="stylesheet" type="text/css" class="alternate-style" title="color-3" href="css/skins/color-3.css" disabled>
-    <link rel="stylesheet" type="text/css" class="alternate-style" title="color-4" href="css/skins/color-4.css" disabled>
-    <link rel="stylesheet" type="text/css" class="alternate-style" title="color-5" href="css/skins/color-5.css" disabled>
-
-
-    <link rel="stylesheet" href="css/style-switcher.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
-
-
+    <link rel="stylesheet" type="text/css" href="css/responsive.css">
 </head>
 
-<div class="preloader">
-    <div class="box">
-        <div></div>
-        <div></div>
-        <div></div>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">
+                <span class="brand-mark">A</span>
+                <span class="brand-name">Anamika Verma</span>
+            </a>
 
-    </div>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
 
-</div>
-
-
-<body class="dark">
-
-
-    <header class="header">
-        <div class="container">
-            <div class="row justify-content-between">
-                <div class="logo">
-                    <a href="index.html">A</a>
-                </div>
-                <div class="hamburger-btn outer-shadow hover-in-shadow">
+            <div class="nav-actions">
+                <a href="anamika_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume">
+                    Resume
+                </a>
+                <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
                     <span></span>
-                </div>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
     </header>
-    <!-- header end -->
 
-    <!--            Navigation Bar                -->
-
-    <nav class="nav-menu">
-        <div class="close-nav-menu outer-shadow hover-in-shadow">
-            &times;
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer-top">
+            <span class="brand-name">Anamika Verma</span>
+            <button type="button" class="close-drawer" id="close-drawer" aria-label="Close menu">
+                <i class="fas fa-xmark"></i>
+            </button>
         </div>
-        <div class="nav-menu-inner">
-            
-            <ul>
-                <li><a href="#home" class="link-item inner-shadow active">Home</a></li>
-                <li><a href="#about" class="link-item outer-shadow hover-in-shadow">About ME</a></li>
-                <li><a href="#services" class="link-item outer-shadow hover-in-shadow">
-                    Extracurricular
-                    </a></li>
-                <li><a href="#projects" class="link-item outer-shadow hover-in-shadow">Projects</a></li>
-                
-                <li><a href="#contact" class="link-item outer-shadow hover-in-shadow">Contact Me</a></li>
-
-            </ul>
-        </div>
-        
-
-    </nav>
-    <div class="fade-out-effect"></div>
-
-    <!--            Navigation Bar                -->
-
-
-
-<!--              Home Section                  -->
-
-<section class="section home-section active" id="home">
-    <div class="container">
-        <div class="row full-screen align-items-center">
-            <div class="home-text">
-                <p>Hello</p>
-                <h2>I am Anamika Verma</h2>
-                <h1><span class="typing"></span></h1>
-                <a href="#about" class="link-item btn-1 outer-shadow hover-in-shadow">More About ME</a>
-            </div>
-            <div class="home-img">
-                <div class="img-box inner-shadow">
-                    <img src="img\portfolio\1694030676563.jpeg.jpg" class="outer-shadow" alt="">
-                </div>
-            </div>
-        </div>
+        <nav class="mobile-nav-links" aria-label="Mobile navigation">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#certifications" class="mobile-link">Certifications</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+        <a href="anamika_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary w-full">
+            View Resume
+        </a>
     </div>
-</section>
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
 
-
-
-    <!--              Home Section                  -->
-
- <!--            About Section               -->
-
-<section class="about-section section" id="about">
-    <div class="container">
-        <div class="row">
-            <div class="section-title">
-                <h2 data-heading="main-info">About Me</h2>
-            </div>
-        </div>
-        <div class="row">
-            <div class="about-img">
-                <div class="img-box inner-shadow">
-                    <img src="img\portfolio\1694030676563.jpeg.jpg" class="outer-shadow hover-in-shadow" alt="">
-                </div>
-
-                <div class="social-links">
-                    <a href="https://www.instagram.com/notebook._23/" target="_blank" class="outer-shadow hover-in-shadow"><i
-            class="fab fa-instagram"></i></a>
-                   
-                    <a href="mailto:anamikatverma888@gmail.com" target="_blank" class="outer-shadow hover-in-shadow"><i
-            class="fab fa-google"></i></a>
-                    <a href="https://github.com/anamika-verma" target="_blank" class="outer-shadow hover-in-shadow"><i
-            class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/anamika-verma" target="_blank" class="outer-shadow hover-in-shadow"><i
-            class="fab fa-linkedin"></i></a>
-                </div>
-            </div>
-
-            <div class="about-info">
-                <p><span>Hi! My name is <span style="color: var(--skin-color);">Anamika Verma</span>. </span>I am a tech enthusiast currently pursuing a Bachelor of Technology in <span style="color: var(--skin-color);">Computer Science and Engineering - Artificial Intelligence</span> at Gautam Buddha University, Greater Noida.</p>
-                <p>My journey includes impactful roles such as <span style="color: var(--skin-color);">Event Management Coordinator</span> for GLICH and <span style="color: var(--skin-color);">Research Coordinator</span> for the Techno Cultural Club. These experiences have equipped me with organizational and analytical skills critical for success in tech-driven projects.</p>
-                <p>With a strong foundation in Python, MySQL, R, and cloud technologies, I have contributed to projects like <span style="color: var(--skin-color);">Farmer's Buddy</span>, an innovative app to streamline the agricultural supply chain. My passion for problem-solving drives me to create technology solutions that make a difference.</p>
-                <a href="https://github.com/anamika8076/my_website/blob/main/anamika_resume.pdf" target="_blank" class="btn-1 btn-0 outer-shadow hover-in-shadow" download>My Resume</a>
-            </div>
-        </div>
-
-
-
-            <!--About tabs-->
-            <div class="row">
-                <div class="about-tabs">
-                    <span class="tab-item outer-shadow active" data-target=".skills">Skills</span>
-                    <span class="tab-item" data-target=".education">Education</span>
-                    <span class="tab-item" data-target=".experience">Experience</span>
-                </div>
-            </div>
-            <!-- Different tabs -->
-            <div class="row">
-                <div class="skills tab-content active">
-                    <div class="row">
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>Python</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(85% - 14px)">
-                                    <span>85%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>MySQL</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(80% - 14px)">
-                                    <span>80%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>R Language</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(70% - 14px)">
-                                    <span>70%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>CSS, HTML</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(75% - 14px)">
-                                    <span>75%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>Google Cloud Platform</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(60% - 14px)">
-                                    <span>60%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>Figma</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(90% - 14px)">
-                                    <span>90%</span>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Skill items-->
-                        <div class="skill-item">
-                            <p>MATLAB</p>
-                            <div class="progress inner-shadow">
-                                <div class="progress-bar" style="width: calc(65% - 14px)">
-                                    <span>65%</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-
-            <div class="row">
-                <div class="experience tab-content">
-                    <div class="row">
-                        <div class="timeline">
-                            <div class="row">
-                                <div class="timeline-item">
-                                    <div class="timeline-item-inner outer-shadow carding">
-                                        <i class="fas fa-briefcase icon"></i>
-                                        <span>
-                                            February, 2024 - Current
-                                        </span>
-                                        <h3>
-                                            Event Management Coordinator
-                                        </h3>
-                                        <h4>
-                                            GLICH, GBU (Technical Fest)
-                                        </h4>
-                                        <p>
-                                            Developed strong communication skills by effectively collaborating with team members, speakers, and participants to ensure a positive and productive event experience.
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-item-inner outer-shadow carding">
-                                        <i class="fas fa-briefcase icon"></i>
-                                        <span>
-                                            October, 2024 - Current
-                                        </span>
-                                        <h3>
-                                            Research Coordinator
-                                        </h3>
-                                        <h4>
-                                            Techno Cultural Club
-                                        </h4>
-                                        <p>
-                                            Coordinated the collection, organization, and analysis of research data for over 10 topics, ensuring data integrity and accuracy, significantly enhancing the research quality and outcomes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="education tab-content">
-                    <div class="row">
-                        <div class="timeline">
-                            <div class="row">
-                                <div class="timeline-item">
-                                    <div class="timeline-item-inner outer-shadow carding">
-                                        <i class="fas fa-graduation-cap icon"></i>
-                                        <span>
-                                            2023 - 2027
-                                        </span>
-                                        <h3>
-                                            Bachelor of Technology
-                                        </h3>
-                                        <h4>
-                                            Gautam Buddha University, Greater Noida
-                                        </h4>
-                                        <p>
-                                            Pursuing a Bachelor of Technology in Computer Science and Engineering with Artificial Intelligence. Achieved a CGPA of 7.68 and developed a strong foundation in programming, data analytics, and artificial intelligence.
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-item-inner outer-shadow carding">
-                                        <i class="fas fa-graduation-cap icon"></i>
-                                        <span>
-                                            2022 - 2023
-                                        </span>
-                                        <h3>
-                                            Intermediate (PCM)
-                                        </h3>
-                                        <h4>
-                                            Jinvani Bharti Public School, Delhi-110043
-                                        </h4>
-                                        <p>
-                                            Completed Intermediate studies with a focus on Physics, Chemistry, and Mathematics. Achieved a score of 79%.
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-item-inner outer-shadow carding">
-                                        <i class="fas fa-graduation-cap icon"></i>
-                                        <span>
-                                            2021 - 2022
-                                        </span>
-                                        <h3>
-                                            Matriculation
-                                        </h3>
-                                        <h4>
-                                            Jinvani Bharti Public School, Delhi-110043
-                                        </h4>
-                                        <p>
-                                            Completed Matriculation with a focus on core subjects such as Science, Mathematics, and Computer Science. Achieved a score of 80%.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-                        
-
-
-
-            <!--        Education Tabs      -->
-
-            <!--About tabs-->
-
-        </div>
-    </section>
-
-
-    <!--            about Section               -->
- <!--            Services Section               -->
- <section class="section service-section" id="services">
-    <div class="container">
-        <div class="row">
-            <div class="section-title">
-                <h2 data-heading="Beyond Academics:">Extracurricular Involvement</h2>
-            </div>
-        </div>
-        <div class="row">
-            <!-- Service Item -->
-            <div class="service-item">
-                <div class="service-item-inner outer-shadow">
-                    <div class="icon inner-shadow">
-                        <i class="fas fa-hands-helping"></i>
-                    </div>
-                    <h3>Mentor at Desh Ke Mentor</h3>
-                    <p>
-                        Provided guidance and support to 10th-grade girls, assisting them with their studies and career choices. Conducted one-on-one sessions and workshops to help them identify strengths and make informed decisions.
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hi, I&apos;m</p>
+                    <h1>Anamika Verma</h1>
+                    <p class="hero-role">B.Tech CSE (AI) Student &amp; Software Developer</p>
+                    <p class="hero-bio">
+                        I&apos;m an undergraduate at Gautam Buddha University (2023&ndash;2027) and a Software Engineer Intern at TickYourList. I enjoy building full-stack web applications, backend services, real-time apps, and practical AI developer tools.
                     </p>
-                </div>
-            </div>
-            <!-- Service Item -->
-            <div class="service-item">
-                <div class="service-item-inner outer-shadow">
-                    <div class="icon inner-shadow">
-                        <i class="fas fa-cloud"></i>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="anamika_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download Resume</a>
+                        <a href="#contact" class="btn btn-text">Contact Me</a>
                     </div>
-                    <h3>Google Cloud Platform Participant</h3>
-                    <p>
-                        Successfully completed two learning paths, "Generative AI Arcade Game" and "Google Cloud Computing Foundations," through Google Cloud Study Jam. Engaged in hands-on labs, quizzes, and lectures led by cloud professionals, dedicating 60 hours over 25 days. Acquired foundational skills in cloud technologies, preparing for a career in cloud engineering.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
-   
-
-    <!-- portfolio section start -->
-    <section class="portfolio-section section" id="projects">
-        <div class="section-title">
-            <h2 data-heading="My Personal">Projects</h2>
-        </div>
-        <div class="cards-list">
-
-           
-  
-            
-              <div class="card 2">
-              <div class="card_image">
-                <img src="img\portfolio\WhatsApp Image 2025-01-19 at 01.52.49_0b0b88ff.jpg" />
-                </div>
-              <div class="card_title title-white">
-                <p>
-                    Farmer's Buddy <a href="https://www.figma.com/proto/vpWrwIBiKQ8qIHRlAJaM7u/Farmers-Market?page-id=0%3A1&node-id=52-229&node-type=CANVAS&viewport=-3855%2C-49%2C0.81&t=KveHzCsUyaVVjFb5-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=5%3A2" target="_blank"><i class="fab fa-figma github-icon"></i></a></p>
-              </div>
-            </div>
-            
-            <div class="card 3">
-                <div class="card_image">
-                  <img src="https://cdn.dribbble.com/userupload/8170983/file/original-faadaa5f79ebf8a552f4039b6e236c28.png?compress=1&resize=1504x1072" />
-                  </div>
-                <div class="card_title title-white">
-                  <p>3D Spider-Man UI Design <a href="https://www.figma.com/file/NTEYsIAwmQQK3py9I8ZfxL/MARVELS-(Community)?type=design&node-id=0%3A1&mode=design&t=ZnCz5ctJubrVMIjb-1" target="_blank"><i class="fab fa-figma github-icon"></i></a></p>
-                </div>
-              </div>
-            
-            <div class="card 4">
-              <div class="card_image">
-                <img src="https://emitra-bugsquashers.netlify.app/Images/Colourful%20Scrapbook%20Collage%20Media%20Marketing%20Brainstorm%20Presentation.png" />
-              </div>
-              <div class="card_title title-white">
-                <p>E-MITRA <a  href="https://emitrafinal.netlify.app/" target="_blank">Live</a></p>
-              </div>
-            </div>
-              
-              <div class="card 5">
-              <div class="card_image">
-                <img src="img\portfolio\Recording_2023-03-25_212325_AdobeExpress(1).gif" />
-                </div>
-              <div class="card_title title-white">
-                <p>
-                    Gemini spotify <a href="https://www.figma.com/file/tOpoyLI4CjFk5IBlANwZx7/Gemini-spotify?type=design&node-id=0%3A1&mode=design&t=snIhCtIYzXi6dqBR-1" target="_blank"><i class="fab fa-figma github-icon"></i></a> </p>
-              </div>
-              </div>
-              <div class="card 6">
-                <div class="card_image">
-                  <img src="img\portfolio\Task .png" />
-                  </div>
-                <div class="card_title title-white">
-                  <p>
-                      Class Central Website Re-design <a href="https://www.figma.com/file/a11qixHNSMonDPZWpUHQNo/Task-2?type=design&node-id=0%3A1&mode=design&t=tDUYHjQuHVWsBp8J-1" target="_blank"><i class="fab fa-figma github-icon"></i></a> </p>
-                </div>
-                </div>
-               
-
-            
-            
-            </div>
-
-
-
-    </section>
-    <!--        portfolio section end-->
-
-    <!--            Contact Section               -->
-
-
-    <section class="contact-section section" id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="section-title">
-                    <h2 data-heading="Contact">Get in Touch</h2>
-                </div>
-            </div>
-            <div class="row">
-                <!--   Contact item     -->
-                <div class="contact-item">
-                    <div class="contact-item-inner outer-shadow">
-                        <i class="fas fa-phone"></i>
-                        <span>Phone Number</span>
-                        <p><a href="tel:8567805002">+91 8076152254</a></p>
+                    <div class="hero-links">
+                        <a href="https://github.com/anamika8076" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/anamika-verma-11343a3a1" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="https://leetcode.com/u/tripti_verma/" target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-code"></i> LeetCode (70+)
+                        </a>
+                        <a href="mailto:anamikatverma888@gmail.com">
+                            <i class="far fa-envelope"></i> anamikatverma888@gmail.com
+                        </a>
                     </div>
                 </div>
-                <!--   Contact item     -->
 
-                <!--   Contact item     -->
-                <div class="contact-item">
-                    <div class="contact-item-inner outer-shadow">
-                        <i class="fas fa-envelope"></i>
-                        <span>Email</span>
-                        <p><a href="mailto:tripti033bteceai21@igdtuw.ac.in">anamikatverma888@gmail.com</a></p>
-                    </div>
+                <div class="hero-photo-wrap">
+                    <img src="img/portfolio/1694030676563.jpeg.jpg" alt="Anamika Verma" class="hero-photo">
                 </div>
-                <!--   Contact item     -->
-
-                <!--   Contact item     -->
-                <div class="contact-item">
-                    <div class="contact-item-inner outer-shadow">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>City</span>
-                        <p>New Delhi, India</p>
-                    </div>
-                </div>
-                <!--   Contact item     -->
             </div>
-            <div class="row">
-                <div class="contact-form">
-                    <form onsubmit="sendEmail(); reset(); return false;" action="https://forms.gle/ZwZuRuL1j6ed7AEs6">
-                        <div class="row">
-                            <div class="w-50">
-                                <div class="input-group outer-shadow ">
-                                    <input type="text" placeholder="Name" name="" id="" class="input-controller">
-                                </div>
-                                <div class="input-group outer-shadow ">
-                                    <input type="email" placeholder="Email" jsname="YPqjbf" id="" class="input-controller">
-                                </div>
-                                <div class="input-group outer-shadow ">
-                                    <input type="number" placeholder="Phone Number" name="" id="" class="input-controller">
-                                </div>
-                                <div class="input-group outer-shadow ">
-                                    <input type="text" placeholder="Subject" name="" id="" class="input-controller">
-                                </div>
-                            </div>
-                            <div class="w-50">
-                                <div class="input-group outer-shadow">
-                                    <textarea name="" class="input-controller" placeholder="Enter your messege here....." id="" cols="30" rows="10"></textarea>
-                                </div>
-                            </div>
+        </section>
 
+        <!-- About & Education -->
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-heading">About &amp; Education</h2>
+                <div class="about-grid">
+                    <div class="card">
+                        <h3>Background</h3>
+                        <p>
+                            I&apos;m currently pursuing a Bachelor of Technology in Computer Science and Engineering (Artificial Intelligence) at Gautam Buddha University, Greater Noida. Alongside my coursework, I work on full-stack web projects with React, Next.js, Node.js, PostgreSQL, and MongoDB, and explore applied Generative AI using Gemini, Groq, and LangChain.
+                        </p>
+                        <p>
+                            Outside of engineering, I have coordinated technical events and research initiatives on campus and currently mentor 10th-grade girls through Desh Ke Mentor.
+                        </p>
+                    </div>
+
+                    <div class="card edu-card">
+                        <div class="edu-top">
+                            <span class="tag">2023 &ndash; 2027</span>
+                            <span class="cgpa">CGPA: 7.95</span>
                         </div>
-                        <div class="row">
-                            <div class="submit-btn">
-                                <button type="submit" class="link-item btn-1 outer-shadow hover-in-shadow">Send Messege</button>
+                        <h3>Gautam Buddha University</h3>
+                        <p class="muted">Greater Noida, Uttar Pradesh</p>
+                        <p class="edu-degree">B.Tech in Computer Science &amp; Engineering (AI)</p>
+                        <ul class="clean-list">
+                            <li>70+ DSA problems solved on LeetCode</li>
+                            <li>Focus on full-stack development, databases, and AI</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="container">
+                <h2 class="section-heading">Experience</h2>
+                <div class="card experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Software Engineer Intern</h3>
+                            <p class="exp-org">TickYourList</p>
+                        </div>
+                        <span class="tag">June 15, 2026 &ndash; August 15, 2026</span>
+                    </div>
+                    <ul class="clean-list">
+                        <li>Developed React.js frontend features and integrated REST APIs.</li>
+                        <li>Improved UI, debugged frontend workflows, and resolved integration issues.</li>
+                        <li>Performed application testing and UAT to identify issues and verify fixes.</li>
+                        <li>Used Git workflows and collaborated across development and testing environments.</li>
+                    </ul>
+                    <div class="pill-row">
+                        <span>React.js</span>
+                        <span>REST APIs</span>
+                        <span>UI Debugging</span>
+                        <span>UAT &amp; Testing</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-top">
+                    <h2 class="section-heading">Projects</h2>
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                        <button type="button" class="filter-btn" data-filter="ai">AI</button>
+                        <button type="button" class="filter-btn" data-filter="realtime">Real-Time</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Hirely -->
+                    <article class="card project-card" data-category="fullstack ai">
+                        <div class="project-head">
+                            <div>
+                                <h3>Hirely</h3>
+                                <p class="project-sub">Full Stack Job Portal</p>
                             </div>
+                            <span class="badge-live">Live</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Built a two-sided job portal with Next.js, React, TypeScript, and Tailwind CSS for candidate job search/applications and recruiter company/applicant management.</li>
+                            <li>Developed four Node.js/Express microservices backed by PostgreSQL, with JWT auth, role-based access controls, Cloudinary uploads, and recruiter status updates.</li>
+                            <li>Integrated Google Gemini for resume analysis and career suggestions, used Kafka to queue emails, and deployed on AWS EC2.</li>
+                        </ul>
+                        <div class="pill-row">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Kafka</span>
+                            <span>Gemini</span>
+                            <span>AWS EC2</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://32-237-40-188.sslip.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live</a>
+                            <a href="https://github.com/anamika8076/Hirely" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- CodeWise AI -->
+                    <article class="card project-card" data-category="ai fullstack">
+                        <div class="project-head">
+                            <div>
+                                <h3>CodeWise AI</h3>
+                                <p class="project-sub">AI-Powered Code Review</p>
+                            </div>
+                            <span class="tag">Marketplace</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Built a VS Code extension and Node.js/Express backend using the Groq API to review selected code across multiple programming languages.</li>
+                            <li>Combined AI feedback with static analysis, JavaScript auto-fixes, code quality scoring, and security checks for XSS, unsafe eval, and hardcoded secrets.</li>
+                            <li>Added npm vulnerability auditing and an editor-based workflow for developers to review findings and fix issues directly in VS Code.</li>
+                        </ul>
+                        <div class="pill-row">
+                            <span>VS Code Extension</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>Groq API</span>
+                            <span>Static Analysis</span>
+                            <span>npm Audit</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://marketplace.visualstudio.com/items?itemName=Anamikaverma.codewise-ai" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Marketplace</a>
+                            <a href="https://github.com/anamika8076/Codewise" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- College Research Portal -->
+                    <article class="card project-card" data-category="fullstack">
+                        <div class="project-head">
+                            <div>
+                                <h3>College Research Portal</h3>
+                                <p class="project-sub">Role-Based MERN Application</p>
+                            </div>
+                            <span class="tag">MERN</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Built a full-stack role-based research management system using MongoDB, Express, React, and Node.js.</li>
+                            <li>Implemented JWT-based authentication and authorization for secure student and faculty access.</li>
+                            <li>Designed RESTful APIs and enforced ownership validation to maintain data integrity and prevent unauthorized updates.</li>
+                        </ul>
+                        <div class="pill-row">
+                            <span>MongoDB</span>
+                            <span>Express</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>JWT</span>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anamika8076/College-Research-Portal" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- Talk-A-Tive Chat App -->
+                    <article class="card project-card" data-category="realtime fullstack">
+                        <div class="project-head">
+                            <div>
+                                <h3>Talk-A-Tive Chat App</h3>
+                                <p class="project-sub">Real-Time WebSocket Messaging</p>
+                            </div>
+                            <span class="badge-live">Live</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Engineered a real-time chat application using Socket.io (WebSockets) enabling instant messaging and live user interactions.</li>
+                            <li>Integrated MongoDB for scalable storage and implemented secure login with JWT and protected routes.</li>
+                            <li>Built features including one-to-one chat, user search, and guest login with a responsive cross-device UI.</li>
+                        </ul>
+                        <div class="pill-row">
+                            <span>Socket.io</span>
+                            <span>WebSockets</span>
+                            <span>MongoDB</span>
+                            <span>JWT</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://chatapp-talk-a-tive.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live</a>
+                            <a href="https://github.com/anamika8076/chatApp" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="container">
+                <h2 class="section-heading">Skills</h2>
+                <div class="card skills-table">
+                    <div class="skill-row">
+                        <span class="skill-label">Languages</span>
+                        <div class="pill-row">
+                            <span>Python</span>
+                            <span>C</span>
+                            <span>JavaScript</span>
+                            <span>SQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Tech</span>
+                        <div class="pill-row">
+                            <span>MERN</span>
+                            <span>Node.js</span>
+                            <span>React</span>
+                            <span>REST APIs</span>
+                            <span>Socket.io</span>
+                            <span>JWT</span>
+                            <span>LangChain</span>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Databases</span>
+                        <div class="pill-row">
+                            <span>MongoDB</span>
+                            <span>PostgreSQL</span>
+                            <span>Redis</span>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Tools</span>
+                        <div class="pill-row">
+                            <span>Docker</span>
+                            <span>Apache Kafka</span>
+                            <span>GCP</span>
+                            <span>GitHub</span>
+                            <span>Figma</span>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Core</span>
+                        <div class="pill-row">
+                            <span>Problem Solving (70+ LeetCode)</span>
+                            <span>Generative AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <h2 class="section-heading">Certifications</h2>
+
+                <div class="two-col-grid">
+                    <div class="card">
+                        <div class="card-head-inline">
+                            <h3>Google Cloud Study Jam (GCP + GenAI)</h3>
+                            <span class="tag">60 hrs / 25 days</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Completed two learning paths: &ldquo;Generative AI Arcade Game&rdquo; and &ldquo;Google Cloud Computing Foundations.&rdquo;</li>
+                            <li>Engaged in hands-on labs, quizzes, and lectures led by cloud professionals.</li>
+                            <li>Built foundational skills in cloud technologies for cloud engineering.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-head-inline">
+                            <h3>Generative AI: GeeksforGeeks</h3>
+                            <span class="tag">LLMs &amp; Prompting</span>
+                        </div>
+                        <ul class="clean-list">
+                            <li>Completed structured training in Generative AI concepts including Large Language Models (LLMs) and prompt engineering.</li>
+                            <li>Gained hands-on experience with AI tools and real-world use cases.</li>
+                            <li>Explored prompt engineering and AI application workflows.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-heading">Contact</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="card contact-card">
+                            <span class="muted small-label">Email</span>
+                            <div class="contact-row">
+                                <a href="mailto:anamikatverma888@gmail.com">anamikatverma888@gmail.com</a>
+                                <button type="button" class="copy-btn" id="copy-email-btn" data-copy="anamikatverma888@gmail.com" aria-label="Copy email">Copy</button>
+                            </div>
+                        </div>
+
+                        <div class="card contact-card">
+                            <span class="muted small-label">Phone</span>
+                            <a href="tel:+918595887984">+91 8595887984</a>
+                        </div>
+
+                        <div class="card contact-card">
+                            <span class="muted small-label">Location</span>
+                            <span>Greater Noida / New Delhi, India</span>
+                        </div>
+                    </div>
+
+                    <form class="card contact-form" id="contact-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
                         </div>
                     </form>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>&copy; <span id="current-year">2026</span> Anamika Verma</span>
+            <a href="#home">Back to top</a>
         </div>
-    </section>
+    </footer>
 
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!--            Contact Section               -->
-    <!--              Style Switcher                    -->
-    <div class="style-switcher outer-shadow">
-        <div class="style-switcher-toggler s-icon outer-shadow hover-in-shadow ">
-            <i class="fas fa-cog fa-spin"></i>
-        </div>
-        
-
-        <h4>Theme Colors</h4>
-        <div class="colors">
-            <span class="color-1" onclick="setActiveStyle('color-1')">
-
-        </span>
-            <span class="color-2" onclick="setActiveStyle('color-2')">
-
-        </span>
-            <span class="color-3" onclick="setActiveStyle('color-3')">
-
-        </span>
-            <span class="color-4" onclick="setActiveStyle('color-4')">
-
-        </span>
-            <span class="color-5" onclick="setActiveStyle('color-5')">
-
-        </span>
-        </div>
-    </div>
-
-
-    <!-- main js -->
     <script src="js/main.js"></script>
-    <!-- style switcher js -->
-    <script src="js/style-switcher.js"></script>
-    <script src="https://smtpjs.com/v3/smtp.js"></script>
 </body>
 
 </html>
